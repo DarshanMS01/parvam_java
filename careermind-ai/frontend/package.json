@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "careermind-ai-root": "file:.."
+  }
+}
